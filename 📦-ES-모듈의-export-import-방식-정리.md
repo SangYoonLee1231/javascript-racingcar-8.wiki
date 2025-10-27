@@ -1,5 +1,9 @@
 JavaScript와 TypeScript에서는 주로 다음 두 가지 방법으로 모듈을 내보내고 가져옵니다.
 
+<br/>
+
+___
+
 #### 1. Named Export (이름을 명시하는 방식)
 
 - 모듈에서 여러 개의 값을 내보낼 때 주로 사용합니다.
@@ -41,6 +45,8 @@ import { sum, multiply } from './utils';
 
 <br/>
 
+___
+
 #### 2. Default Export (기본 방식)
 
 - 모듈에서 하나의 주요 값만 내보낼 때 주로 사용합니다.
@@ -71,3 +77,5 @@ import WhateverNameYouWant from './MyComponent';
 ```
 
 그렇지만, 가독성을 위해 원본 이름과 동일한 이름을 사용하는 것을 권장한다고 합니다.
+
+<br/>
