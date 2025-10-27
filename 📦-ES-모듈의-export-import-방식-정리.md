@@ -20,6 +20,8 @@ export const MyComponent = () => {
 };
 ```
 
+<br/>
+
 여러 개를 export하는 것도 가능합니다.
 
 ```ts
@@ -34,6 +36,8 @@ export const multiply = (a, b) => a * b;
 // 사용할 때는 중괄호 {}를 써서 가져옵니다.
 import { MyComponent } from './MyComponent';
 ```
+
+<br/>
 
 여러 개를 동시에 가져오는 것도 가능합니다.
 
@@ -52,6 +56,8 @@ ___
 - 모듈에서 하나의 주요 값만 내보낼 때 주로 사용합니다.
 - 하나의 모듈에서 오직 하나만 사용 가능합니다.
 
+<br/>
+
 📌 예시: 모듈 내보내기 (export default)
 
 ```ts
@@ -63,12 +69,16 @@ const MyComponent = () => {
 export default MyComponent;
 ```
 
+<br/>
+
 📌 예시: 모듈 가져오기 (import)
 
 ```ts
 // 하나의 파일에 하나의 모듈만 존재하므로, 중괄호 없이 자유로운 이름으로 가져올 수 있습니다.
 import MyComponent from './MyComponent';
 ```
+
+<br/>
 
 이름을 다르게 쓰는 것도 가능합니다.
 
