@@ -74,7 +74,7 @@ export default MyComponent;
 📌 예시: 모듈 가져오기 (import)
 
 ```ts
-// 하나의 파일에 하나의 모듈만 존재하므로, 중괄호 없이 자유로운 이름으로 가져올 수 있습니다.
+// 하나의 파일에 하나의 모듈만 내보낼 때 사용되므로, 중괄호 없이 자유로운 이름으로 가져올 수 있습니다.
 import MyComponent from './MyComponent';
 ```
 
